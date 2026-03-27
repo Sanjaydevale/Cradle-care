@@ -36,8 +36,8 @@ GLOBAL_AUDIO_CRY_PROB = 0.0
 GLOBAL_VIDEO_CRY_CONFIDENCE = 0.0
 GLOBAL_STATUS_MESSAGE = "SYSTEM ONLINE"
 
-MAILGUN_DOMAIN = "mg.sanjayj.dev"
-MAILGUN_API_KEY = "d1fb7f21f7f5956f289138fac2fd48a4-ba8a60cd-f211380f"	
+MAILGUN_DOMAIN = "yourDomain"  # add your domain here 
+MAILGUN_API_KEY = "api-key-here"	# add your own api key
 # --- UTILITIES ---
 
 def send_alert_email(reason):
